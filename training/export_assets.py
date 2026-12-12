@@ -97,7 +97,7 @@ def main():
     vocab = load_vocab(name)
     uni = np.load(os.path.join(TRAINING_OUTPUT_DIR, "unigram_logp.npy"))
     for fn in ("chars.csv", "all_chars.csv"):
-        shutil.copyfile(os.path.join(ROOT, "source_data", fn), os.path.join(APP_ASSETS_DIR, "bopomofo_" + fn))
+        shutil.copyfile(os.path.join(ROOT, "preprocessed", fn), os.path.join(APP_ASSETS_DIR, "bopomofo_" + fn))
     export_units(lex, vocab, uni, os.path.join(APP_ASSETS_DIR, "bopomofo_units.bin"))
     export_model(name, os.path.join(APP_ASSETS_DIR, "bopomofo_model.bin"))
 

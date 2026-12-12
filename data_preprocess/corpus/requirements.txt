@@ -1,0 +1,8 @@
+# 建置環境：Python 3.11（conda），步驟 2 需要 NVIDIA GPU（CUDA 12 / cuDNN 9）
+g2pw==0.1.1
+jieba==0.42.1
+onnxruntime-gpu==1.20.0
+torch==2.5.1        # cu121 版；g2pw_run.py 借用 torch 自帶的 CUDA 函式庫
+numpy==1.26.0
+pandas==3.0.3
+pyarrow==20.0.0

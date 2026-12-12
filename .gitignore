@@ -2,5 +2,8 @@ source_data/lines.jsonl
 training_output/
 __pycache__/
 .claude/
-bopomofo-implementation.md
-rules.txt
+source/*.parquet
+source/G2PWModel
+source/cns11643
+preprocessed/
+data_preprocess/*/*/output/*

@@ -1,7 +1,7 @@
 import csv
 import os
 
-SOURCE_DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "source_data")
+SOURCE_DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "preprocessed")
 
 
 class UnitTable:

@@ -66,7 +66,7 @@ def main():
     rng = np.random.default_rng(0)
     tr_t, tr_o = load("train")
     va_t, va_o = load("valid")
-    n_units = sum(1 for _ in open(os.path.join(TRAINING_OUTPUT_DIR, "..", "source_data", "units.csv"), encoding="utf-8")) - 1
+    n_units = sum(1 for _ in open(os.path.join(TRAINING_OUTPUT_DIR, "..", "preprocessed", "units.csv"), encoding="utf-8")) - 1
     vocab = Vocab(tr_t, n_units, cfg["min_count"])
     vocab.save(os.path.join(TRAINING_OUTPUT_DIR, f"{args.name}_vocab.npz"))
     tr_v = vocab.unit2v[tr_t]

@@ -7,7 +7,7 @@ import sys
 import numpy as np
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-SOURCE_DATA_DIR = os.path.join(ROOT, "source_data")
+SOURCE_DATA_DIR = os.path.join(ROOT, "preprocessed")
 TRAINING_OUTPUT_DIR = os.path.join(ROOT, "training_output")
 
 VALID_FRAC = 0.01
